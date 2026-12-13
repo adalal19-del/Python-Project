@@ -1,0 +1,35 @@
+
+from datetime import date
+print('Employee DOB and WA Automation')
+def d():
+    name=['Ajay Bunga','Aman','Dilip','Atul']
+    dob=['13/12/1947','12/10/1990','04/04/1981','22/08/1981']
+    WA=['13/12','15/12','01/01','10/07']
+    joining_year=[2020,2021,2019,2022]
+
+    today= date.today()
+    today_dob=today.strftime('%d/%m')
+    today_WA=today.strftime('%d/%m')
+
+    print('Today:', today)
+    print('Today DOB Format:', today_dob)
+    print('Today WA Forma:',today_WA)
+    for i in range(len(name)):
+        employee_dob = dob[i][:5].replace('/','')
+        if employee_dob == today_dob.replace('/', ''):
+            print('🎂Happy birthday',name[i])
+        employee_WA=WA[i]
+        if employee_WA==today_WA:
+            service_years=today.year-joining_year[i]
+            print('🎉Happy Work Anniversay',name[i])
+            print(name[i],'completed',service_years,'year with the R1RCM')
+d()
+def options():
+    ch=input('you want continue y/n...').lower()
+    if ch=='y':
+        d()
+        print('You choose the y option')
+    else:
+        print('Thank you for use of this service')
+d()
+options()
