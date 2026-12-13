@@ -1,6 +1,6 @@
 import streamlit as st
 from datetime import date
-st.title('🎉 Employee DOB and WA Automation')
+st.title('🎉 Employee DOB and Work Anniversay Update')
 st.write('Birthday and Work Anniversary Dashboard')
 def d():
     name=['Dilip', 'Atul','Sudhir','Pawan','Yukti','Aman','Preeti','Ratna','K Pushpa','Ajay Bunga','Ratan','Shanti','Saurabh','Manisha','Poonam','Seema','Urvashi','Samrat','Shubham']
@@ -26,13 +26,11 @@ def d():
             st.success('🎉Happy Work Anniversay' +name[i])
             st.balloons()
             st.write(name[i],'completed',service_years,'year with the R1RCM')
-d()
 def options():
-    ch=input('you want continue y/n...').lower()
+    ch=st.write('you want continue y/n...').lower()
     if ch=='y':
         d()
         st.write('You choose the y option')
     else:
         st.write('Thank you for use of this service')
-d()
 options()
