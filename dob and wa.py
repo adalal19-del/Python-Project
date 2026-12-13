@@ -27,10 +27,15 @@ def d():
             st.balloons()
             st.write(name[i],'completed',service_years,'year with the R1RCM')
 def options():
-    ch=st.radio('you want continue y/n...').lower()
-    if ch=='y':
-        d()
-        st.write('You choose the y option')
-    else:
-        st.write('Thank you for use of this service')
+    ch = st.radio(
+        'Do you want to continue?',
+        ['Yes', 'No']
+    )
+
+    if st.button('Submit'):
+        if ch == 'Yes':
+            st.write('You chose the Yes option')
+            d()
+        else:
+            st.success('Thank you for using this service!')
 options()
