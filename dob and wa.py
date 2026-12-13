@@ -34,7 +34,7 @@ def options():
 
     if st.button('Submit'):
         if ch == 'Yes':
-            st.write('You chose the Yes option')
+            st.write('Let's check who is having birthday or work anniversary')
             d()
         else:
             st.success('Thank you for using this service!')
