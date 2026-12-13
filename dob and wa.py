@@ -27,7 +27,7 @@ def d():
             st.balloons()
             st.write(name[i],'completed',service_years,'year with the R1RCM')
 def options():
-    ch=st.write('you want continue y/n...').lower()
+    ch=st.radio('you want continue y/n...').lower()
     if ch=='y':
         d()
         st.write('You choose the y option')
