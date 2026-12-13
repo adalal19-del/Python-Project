@@ -18,11 +18,11 @@ def d():
     for i in range(len(name)):
         employee_dob = dob[i][:5].replace('/','')
         if employee_dob == today_dob.replace('/', ''):
-            st.success('🎂Happy birthday',+name[i])
+            st.success('🎂Happy birthday' +name[i])
         employee_WA=WA[i]
         if employee_WA==today_WA:
             service_years=today.year-joining_year[i]
-            st.success('🎉Happy Work Anniversay',+name[i])
+            st.success('🎉Happy Work Anniversay' +name[i])
             st.write(name[i],'completed',service_years,'year with the R1RCM')
 d()
 def options():
