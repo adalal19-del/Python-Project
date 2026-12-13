@@ -3,7 +3,7 @@ from datetime import date
 st.title('🎉 Employee DOB and WA Automation')
 st.write('Birthday and Work Anniversary Dashboard')
 def d():
-    name=['Dilip', 'Atul','Sudhir Tonger','Pawan','Yukti Pandey','Aman','Preeti,'Ratna','K Pushpa','Ajay Bunga','Ratan','Shanti','Saurabh','Manisha','Poonam','Seema','Urvashi,'Samrat','Shubham']
+    name=['Dilip', 'Atul','Sudhir Tonger','Pawan','Yukti Pandey','Aman','Preeti,'Ratna','K Pushpa','Ajay Bunga','Ratan','Shanti','Saurabh','Manisha','Poonam','Seema','Urvashi','Samrat','Shubham']
     dob=['13/12/1947','12/10/1990','04/04/1981','22/08/1981','16/12/1994','01/02/1997','04/03/1995','05/04/1998','11/04/1998','14/05/2000','15/05/2000','16/06/2000','17/08/2000','19/09/2000','20/09/2000','14/10/2002','15/10/2003','17/11/2000','18/12/2000']
     WA=['13/12','15/12','01/01','10/07','17/12','18/12','19/12','01/01','01/02','15/03','17/03','31/03','16/07','20/07','28/12','10/10','15/11','19/12','20/12']
     joining_year=[2020,2021,2019,2022,2020,2020,2021,2023,2023,2023,2024,2025,2026,2025,2022,2021,2023,2024,2025]
