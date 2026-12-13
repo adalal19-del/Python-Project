@@ -1,6 +1,7 @@
-
+import streamlist as st
 from datetime import date
-print('Employee DOB and WA Automation')
+st.title('🎉 Employee DOB and WA Automation')
+st.write('Birthday and Work Anniversary Dashboard')
 def d():
     name=['Ajay Bunga','Aman','Dilip','Atul']
     dob=['13/12/1947','12/10/1990','04/04/1981','22/08/1981']
@@ -11,25 +12,25 @@ def d():
     today_dob=today.strftime('%d/%m')
     today_WA=today.strftime('%d/%m')
 
-    print('Today:', today)
-    print('Today DOB Format:', today_dob)
-    print('Today WA Forma:',today_WA)
+    st.write('Today:', today)
+    st.write('Today DOB Format:', today_dob)
+    st.write('Today WA Forma:',today_WA)
     for i in range(len(name)):
         employee_dob = dob[i][:5].replace('/','')
         if employee_dob == today_dob.replace('/', ''):
-            print('🎂Happy birthday',name[i])
+            st.success('🎂Happy birthday',name[i])
         employee_WA=WA[i]
         if employee_WA==today_WA:
             service_years=today.year-joining_year[i]
-            print('🎉Happy Work Anniversay',name[i])
-            print(name[i],'completed',service_years,'year with the R1RCM')
+            st.success('🎉Happy Work Anniversay',name[i])
+            st.write(name[i],'completed',service_years,'year with the R1RCM')
 d()
 def options():
     ch=input('you want continue y/n...').lower()
     if ch=='y':
         d()
-        print('You choose the y option')
+        st.write('You choose the y option')
     else:
-        print('Thank you for use of this service')
+        st.write('Thank you for use of this service')
 d()
 options()
