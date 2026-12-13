@@ -1,3 +1,4 @@
+import streamlit as st
 from datetime import date
 st.title('🎉 Employee DOB and WA Automation')
 st.write('Birthday and Work Anniversary Dashboard')
